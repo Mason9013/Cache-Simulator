@@ -1,4 +1,4 @@
-CXX = g++
+CXX = g++-15
 CXXFLAGS = -O2 -Wall
 
 TARGET = cache_sim
